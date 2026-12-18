@@ -5,6 +5,16 @@
 
 # dotenv files
 .env
+.env.*
+!.env.example
+
+# Local secrets, keys and database backups
+secrets.json
+appsettings.Local.json
+appsettings.*.Local.json
+*.pem
+*.key
+*.bak
 
 # User-specific files
 *.rsuser
